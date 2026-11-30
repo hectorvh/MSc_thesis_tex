@@ -8,7 +8,7 @@
 %% Companion to Main_ThesisV5-02.tex (24 Nov 2026): Work Plan and Scope, moved out of the main proposal.
 %% Out of Scope and Future Work were removed in V5-02 and are kept in notes only.
 
-\title{Work Plan and Scope\\\large Task-Driven Integration of Drone, Sensor and Geodata Streams across Egocentric and Allocentric Views for Decision Support in Emergency Response}
+\title{Work Plan and Scope\\\large Integrating UAV Data and Geodata with Visual Cues for Situation Awareness and Decision Support in Emergency Response: A Unity-Based Simulation}
 
 \author{Hector Valdes}
 \date{November 2026}
@@ -32,7 +32,7 @@ The thesis is planned for 26 weeks, including two buffer weeks. Writing runs in 
 \midrule
 1-4 & Requirements & Literature on decision processes; interviews with practitioners via DRZ; task model; requirements list by role (information, visualization, integration); draft study design; submit ethics application & Requirements agreed with supervisor; ethics submitted \\
 5-6 & Set-up & Choose information sources; prepare scene, geodata, and video or simulation; define tasks for the evaluation & Set-up fixed \\
-7-12 & Integration system & Ingest and event store; event extraction (persons, hotspots, change); georeferencing; cross-view rendering in map, 3D model, and video; role-based configuration; draft system chapter & Feature freeze (week 12) \\
+7-12 & Integration system & Ingest and event store; event extraction (persons, hotspots, change); georeferencing; cross-view rendering in map, 3D model, exocentric view, and video; visual cues; role-based configuration; draft system chapter & Feature freeze (week 12) \\
 13 & Buffer & Bug fixing and catch-up & -- \\
 14-16 & Evaluation preparation & Technical evaluation (projection error, delay, update rate); baseline conditions; scripted scenarios; 2-3 pilot sessions; recruitment; draft methods chapter & Technical results; ethics approval; study ready \\
 17-20 & User study & Sessions with participants; data cleaning in parallel & Data collection complete \\
@@ -50,9 +50,9 @@ The thesis is planned for 26 weeks, including two buffer weeks. Writing runs in 
 
 \begin{description}[style=nextline]
   \item[Requirements] Requirements of first responders for two to three decision tasks, at the hierarchy levels identified in Step 1, grouped by role.
-  \item[Set-up] One incident scenario with one or two UAVs (RGB and thermal), existing geodata, and one additional sensor stream.
-  \item[Events] Detected persons, fire hotspots, and changes such as water level, extracted with existing detectors and simple thresholds.
-  \item[Views] Egocentric drone video and allocentric map and 3D model, linked in both directions.
+  \item[Set-up] One simulated incident scenario in Unity with one primary UAV (RGB and thermal cameras), a second simulated camera for the exocentric view (UAV, ground robot, or fixed camera), positions of UAVs, robots, and response teams, and existing geodata (base map, elevation model, 3D building model, hazard zones). UAV data and geodata are a scoping choice; the design is source-agnostic so that other sources can be added later.
+  \item[Events] Victims, fire hotspots, and changes such as water level, extracted with existing detectors and simple thresholds.
+  \item[Views and cues] Egocentric UAV video, exocentric view from the second camera, and allocentric map and 3D model, linked in both directions by visual cues (shared target markers, positions of own UAVs, robots, and teams, camera footprints, off-screen indicators, geodata overlays).
   \item[Evaluation] Technical evaluation of projection error, delay, and update rate; user study comparing view configurations on the defined tasks.
 \end{description}
 

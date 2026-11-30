@@ -1,12 +1,38 @@
 % ReferencesV5-02.bib -- references for Main_ThesisV5-02.tex
 % Source review of 24 Nov 2026 (Consensus + SCImago):
 %   every entry is a peer-reviewed journal article in a Q1 or Q2 journal (SJR best quartile),
-%   except hart1988 (book chapter, standard NASA-TLX citation).
+%   except kruijff2021 and friedrich2020respondrone (peer-reviewed conference papers, kept as requirement
+%   sources) and hart1988 (book chapter, standard NASA-TLX citation).
+%   Secondary references that do not meet the criteria: SecondaryReferencesV5-02.bib
 %   Problem and requirements sources are from 2016 or later; endsley1995, hollands2011 and hart1988
 %   are foundational method/theory sources.
 %   Entries marked "verify" still need volume, pages or DOI checked against the publisher page.
 
 % ==== Problem definition and requirements (2016 or later) ================
+
+
+
+
+
+@inproceedings{kruijff2021,
+  title     = {German Rescue Robotics Center ({DRZ}): A Holistic Approach for Robotic Systems Assisting in Emergency Response},
+  author    = {Kruijff-Korbayov{\'a}, Ivana and Grafe, Robert and Heidemann, Nils and Berrang, Alexander and Hussung, Cai and Willms, Christian and Fettke, Peter and Beul, Marius and Quenzel, Jan and Schleich, Daniel and others},
+  booktitle = {2021 IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR)},
+  pages     = {138--145},
+  year      = {2021},
+  publisher = {IEEE}
+}
+% Conference paper (exception): DRZ partner paper, requirement source
+
+@inproceedings{friedrich2020respondrone,
+  author    = {Friedrich, Max and Borkowski, Michael and Lieb, Teemu Joonas},
+  title     = {A Multi-{UAS} Platform to Accelerate Situation Assessment in First Response Missions -- Identification of User Needs and System Requirements Using Design Thinking},
+  booktitle = {2020 AIAA/IEEE 39th Digital Avionics Systems Conference (DASC)},
+  publisher = {IEEE},
+  year      = {2020},
+  doi       = {10.1109/DASC50938.2020.9256469}
+}
+% Conference paper (exception): user needs by role, requirement source
 
 @article{surmann2024,
   title     = {Lessons from robot-assisted disaster response deployments by the German Rescue Robotics Center task force},
@@ -20,6 +46,15 @@
 }
 % Journal of Field Robotics: Q1
 
+@book{murphy2014disaster,
+  author    = {Murphy, Robin R.},
+  title     = {Disaster Robotics},
+  publisher = {MIT Press},
+  address   = {Cambridge, MA},
+  year      = {2014}
+}
+% Book (exception): foundational reference on disaster robotics, background only, not a requirement source
+
 @article{delmerico2019,
   title     = {The current state and future outlook of rescue robotics},
   author    = {Delmerico, Jeffrey and Mintchev, Stefano and Giusti, Alessandro and Gromov, Boris and Melo, Kamilo and Horvat, Tomislav and Cadena, Cesar and Hutter, Marco and Ijspeert, Auke and Floreano, Dario and Gambardella, Luca M. and Siegwart, Roland and Scaramuzza, Davide},
@@ -32,23 +67,38 @@
 }
 % Journal of Field Robotics: Q1
 
-@article{kedia2020sa,
-  title     = {Technologies Enabling Situational Awareness During Disaster Response: A Systematic Review},
-  author    = {Kedia, Tara and others},
-  journal   = {Disaster Medicine and Public Health Preparedness},
-  year      = {2020},
+@article{jayawardene2021quality,
+  title     = {The Role of Data and Information Quality during Disaster Response Decision-Making},
+  author    = {Jayawardene, Vimukthi and Huggins, Thomas J. and Prasanna, Raj and Fakhruddin, Bapon},
+  journal   = {Progress in Disaster Science},
+  volume    = {12},
+  pages     = {100202},
+  year      = {2021},
+  doi       = {10.1016/j.pdisas.2021.100202}
+}
+% Progress in Disaster Science: Q1 (SJR, Safety Research)
+
+@article{shah2019bigdata,
+  title     = {The Rising Role of Big Data Analytics and {IoT} in Disaster Management: Recent Advances, Taxonomy and Prospects},
+  author    = {Shah, Syed Attique and others},
+  journal   = {IEEE Access},
+  year      = {2019},
   note      = {verify volume, pages, DOI and full author list}
+}
+% IEEE Access: Q1 (SJR)
+
+@article{kedia2022sa,
+  title     = {Technologies Enabling Situational Awareness During Disaster Response: A Systematic Review},
+  author    = {Kedia, Tara and Ratcliff, Jeremy and O'Connor, Megan and Oluic, Sophia and Rose, Michelle and Freeman, Jeff and Rainwater-Lovett, Kaitlin},
+  journal   = {Disaster Medicine and Public Health Preparedness},
+  volume    = {16},
+  number    = {1},
+  pages     = {341--359},
+  year      = {2022},
+  doi       = {10.1017/dmp.2020.196}
 }
 % Disaster Medicine and Public Health Preparedness: Q2 (SJR); note JCR lists Q3
 
-@article{sibley2018uav,
-  title     = {Remote Scene Size-up Using an Unmanned Aerial Vehicle in a Simulated Mass Casualty Incident},
-  author    = {Sibley, Aaron K. and others},
-  journal   = {Prehospital Emergency Care},
-  year      = {2018},
-  note      = {verify volume, pages, DOI and full author list}
-}
-% Prehospital Emergency Care: Q1
 
 @article{hancko2026c2,
   title     = {Developing an Integrated Command-and-Control Training Environment for Fire and Rescue Services: From {GIS} and {UAV} Data to Virtual Reality Simulation},
@@ -147,16 +197,68 @@
 }
 % Human Factors: Q1
 
-@article{hollands2011,
-  title     = {Viewpoint tethering for remotely operated vehicles: effects on complex terrain navigation and spatial awareness},
-  author    = {Hollands, Justin G. and Lamb, Matthew},
-  journal   = {Human Factors},
-  volume    = {53},
+
+% ==== Views, visual cues and perspective taking (added 25 Nov 2026) =======
+
+@article{ruano2017ar,
+  title     = {Augmented Reality Tool for the Situational Awareness Improvement of {UAV} Operators},
+  author    = {Ruano, Susana and Cuevas, Carlos and Gallego, Guillermo and Garc{\'\i}a, Narciso},
+  journal   = {Sensors},
+  volume    = {17},
   number    = {2},
-  pages     = {154--167},
-  year      = {2011}
+  pages     = {297},
+  year      = {2017},
+  doi       = {10.3390/s17020297}
 }
-% Human Factors: Q1 (foundational, older than 10 years; not a requirements source)
+% Sensors (MDPI): SJR Q2 in 2017, Q1 in 2021-2023
+
+@article{franceschini2025aeroassistant,
+  title     = {{AeroAssistant}: A Modern and Flexible {UAV} Teleoperation Framework},
+  author    = {Franceschini, Riccardo and others},
+  journal   = {Journal of Intelligent \& Robotic Systems},
+  year      = {2025},
+  note      = {verify volume, article number, DOI and full author list}
+}
+% Journal of Intelligent & Robotic Systems: SJR best quartile Q1 (SJR 0.768, 2024)
+
+@article{rebensky2021hud,
+  title     = {Impact of Heads-Up Displays on Small Unmanned Aircraft System Operator Situation Awareness and Performance: A Simulated Study},
+  author    = {Rebensky, Summer and others},
+  journal   = {International Journal of Human-Computer Interaction},
+  year      = {2021},
+  note      = {verify volume, pages, DOI and full author list}
+}
+% International Journal of Human-Computer Interaction: Q1 (SJR 1.025 in 2023)
+
+@article{uhde2026allocentric,
+  title     = {Allocentric Teleoperation for Variable Perspective Multirobot Coordination},
+  author    = {Uhde, Constantin and others},
+  journal   = {Science Robotics},
+  year      = {2026},
+  note      = {verify volume, article number, DOI and full author list}
+}
+% Science Robotics: Q1
+
+
+
+@article{brucato2022measuring,
+  title     = {Measuring Spatial Perspective Taking: Analysis of Four Measures Using Item Response Theory},
+  author    = {Brucato, Maria and others},
+  journal   = {Topics in Cognitive Science},
+  year      = {2022},
+  note      = {verify volume, pages, DOI and full author list}
+}
+% Topics in Cognitive Science: Q1
+
+
+@article{friedman2019sot,
+  title     = {A Computerized Spatial Orientation Test},
+  author    = {Friedman, Alinda and others},
+  journal   = {Behavior Research Methods},
+  year      = {2019},
+  note      = {verify volume, pages, DOI and full author list}
+}
+% Behavior Research Methods: Q1
 
 % ==== Evaluation instruments ===============================================
 

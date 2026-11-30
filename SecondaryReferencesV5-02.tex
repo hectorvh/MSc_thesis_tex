@@ -1,0 +1,115 @@
+\documentclass{article}
+
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[letterpaper]{geometry}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{url}
+
+%% Companion to Main_ThesisV5-02.tex (25 Nov 2026).
+%% Secondary references: possibly useful for the literature review, but they do not meet the proposal's
+%% source criteria (peer-reviewed Q1/Q2 journal; requirement sources from 2016 or later).
+%% Reinstated in the main proposal as requirement sources: kruijff2021 and friedrich2020respondrone.
+%% Not listed: ashry2026uspi (could not be verified in Consensus or on the web).
+
+\title{Secondary References\\\large Integrating UAV Data and Geodata with Visual Cues for Situation Awareness and Decision Support in Emergency Response: A Unity-Based Simulation}
+
+\author{Hector Valdes}
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+These references are not cited in the proposal because they are conference papers, books, or older than ten years.
+Older sources may support the theory in the literature review, but not the requirements, which are based on the current state of the art.
+
+\section{Conference Papers}
+
+\begin{table}[h]
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Reference} & \textbf{Why secondary} & \textbf{Possible use} \\
+\midrule
+\citet{friedrich2022respondrone} & Conference (DASC) & Integration platforms: multi-UAV situation awareness platform for first responders (continuation of the ResponDrone needs study). \\
+\citet{carvalho2025geolocation} & Conference (SVR) & Georeferencing: clicking objects in RTK drone video and placing them on a DEM by ray--DEM intersection, below 5\,m error from above 100\,m altitude. \\
+\citet{crowley2014aerialar} & Conference (CHI EA); older than 10 years & Map-to-video projection: points of interest overlaid on UAV imagery. \\
+\citet{nalamothu2024vizcom} & Conference (SSRR) & Integration platforms: AR sharing of geotagged information between remote and on-site operators. \\
+\citet{pretolesi2025hri} & Conference (MUM) & Views: viewpoint and immersion compared with professional first responders supporting a ground robot. \\
+\citet{agrawal2020drones} & Conference (CHI) & Requirements background: co-design of a human--drone emergency response system with responders. \\
+\bottomrule
+\end{tabularx}
+\caption{Peer-reviewed conference papers.}
+\end{table}
+
+\section{Older Theory Sources}
+
+\begin{table}[h]
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Reference} & \textbf{Why secondary} & \textbf{Possible use} \\
+\midrule
+\citet{thomas2001} & Conference (HFES); 2001 & Theory: cognitive tunneling and frame-of-reference effects of egocentric displays on spatial judgements and change detection. \\
+\citet{kozhevnikov2001dissociation} & 2001 (Memory \& Cognition, Q1) & Theory: perspective taking is separable from mentally rotating objects. \\
+\citet{he2022ivtt} & Journal (Frontiers in Virtual Reality, Q1), 2022 & Theory: perspective taking measured in immersive VR; map-to-first-person transfer produces larger errors than 2D tests. \\
+\citet{hollands2011} & 2011 (Human Factors, Q1) & Theory: viewpoint tethering for remotely operated vehicles; egocentric versus tethered views for navigation and spatial awareness. \\
+\citet{pavlovic2009} & 2009 (Human Factors, Q1) & Theory: reference-frame congruency between map and camera views in search and rescue tasks. \\
+\bottomrule
+\end{tabularx}
+\caption{Older sources for the theory part of the literature review.}
+\end{table}
+
+\section{Meet the Criteria, Not Cited}
+
+\begin{table}[h]
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Reference} & \textbf{Status} & \textbf{Possible use} \\
+\midrule
+\citet{roldan2017} & Journal (Sensors), 2017 & Views: immersion and prediction in multi-robot interfaces and operator situation awareness. \\
+\citet{recchiuto2016swarm} & Journal (Robotics and Autonomous Systems), 2016 & Views: visual feedback from multiple cameras in a UAV human--swarm interface. \\
+\citet{penney2022threat} & Journal (Cognition, Technology \& Work, Q1), 2022 & Theory: critical decisions under time pressure across police, military, ambulance, and fire services. \\
+\citet{power2017inertia} & Journal (Psychology, Public Policy, and Law, Q1), 2017 & Theory: challenges to incident command decisions in ambiguous, dynamic major emergencies. \\
+\citet{sibley2018uav} & Journal (Prehospital Emergency Care, Q1), 2018 & Example: paramedics locating casualties from UAV video of a simulated mass-casualty incident; only about half placed at least 12 of 15 casualties in the correct 27\,$\times$\,20\,m area. \\
+\citet{orti2025switching} & Journal (Scientific Reports, Q1), 2025 & Theory: cognitive load of switching between egocentric and allocentric frames of reference. \\
+\citet{reale2023decision} & Journal (J. Cognitive Engineering and Decision Making, Q1), 2023 & Theory: systematic review of decision making in high-risk events (time pressure, stress, uncertainty); mostly healthcare studies. \\
+\bottomrule
+\end{tabularx}
+\caption{Journal articles that meet the criteria but are not cited in the proposal yet.}
+\end{table}
+
+\section{Field Reports and Murphy References}
+
+\begin{table}[h]
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Reference} & \textbf{Why secondary} & \textbf{Possible use} \\
+\midrule
+\citet{kruijff2016amatrice} & Conference (SSRR) & Example: two UGVs and three UAVs deployed in Amatrice in 2016 at the request of the Italian fire brigade to model two damaged churches. \\
+\citet{kruijff2012mirandola} & Conference (SSRR); 2012 & Example: UAV and UGV missions in the damaged cathedral of Mirandola after the 2012 earthquake. \\
+\citet{murphy2004hri} & 2004 & Theory: human--robot interaction in rescue robotics. \\
+\citet{murphy2004trial} & Magazine; 2004 & Background: early rescue robot deployments. \\
+\citet{murphy2006katrina} & Workshop; 2006 & Example: micro air vehicles at Hurricane Katrina. \\
+\citet{murphy2016handbook} & Book chapter; 2016 & Background: overview of disaster robotics. \\
+\citet{murphy2018webinar} & Webinar; 2018 & Background: evidence-based use of small UAS for hurricanes. \\
+\bottomrule
+\end{tabularx}
+\caption{Field reports and further references by Murphy.}
+\end{table}
+
+\bibliographystyle{unsrtnat}
+\bibliography{SecondaryReferencesV5-02}
+
+\end{document}

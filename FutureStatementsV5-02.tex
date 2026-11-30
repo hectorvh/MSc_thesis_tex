@@ -1,0 +1,91 @@
+\documentclass{article}
+
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[letterpaper]{geometry}
+\usepackage{enumitem}
+\usepackage{url}
+\usepackage{tabularx}
+\usepackage{booktabs}
+
+%% Companion to Main_ThesisV5-02.tex (30 Nov 2026).
+%% Statements and examples removed from the proposal, kept as options for later versions or the full thesis.
+%% Uses both bibliographies: ReferencesV5-02.bib and SecondaryReferencesV5-02.bib.
+
+\title{Possible Future Statements\\\large Integrating UAV Data and Geodata with Visual Cues for Situation Awareness and Decision Support in Emergency Response: A Unity-Based Simulation}
+\author{Hector Valdes}
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{Problem Definition: Emergency Response and Data Sources}
+\begin{itemize}
+  \item \textbf{Importance of situation awareness} (Kedia et al.\ was also cited in the opening sentence of the problem definition until 30 Nov 2026). Situation awareness is critical for a rapid, efficient, and effective disaster response; with incomplete situation awareness, decisions are inefficient and potentially ineffective because they target a situation different from the one at hand \cite{kedia2022sa}.
+  \item \textbf{Volunteered geographic information.} Disaster response data also arrives as volunteered geographic information from mobile devices and social media \cite{jayawardene2021quality}.
+  \item \textbf{Alternative source for UAVs as an information source.} UAVs have become a useful source of information to support assessment and decision making in emergency operations \cite{delmerico2019}.
+  \item \textbf{Erftstadt example.} During the 2021 flood in Erftstadt, the German Rescue Robotics Center (DRZ) compared elevation profiles derived from UAV images of two consecutive days, found that the water level had dropped by about 40\,cm, and pulled the emergency forces back by 100\,m; the information from the flights was compiled into a presentation for the command staff later that night \cite{surmann2024}.
+  \item \textbf{Amatrice example.} After the 2016 earthquake, two ground robots and three UAVs were deployed in Amatrice at the request of the Italian fire brigade to build 3D models of two damaged churches \cite{kruijff2016amatrice}.
+  \item \textbf{Mirandola example.} After the 2012 earthquake, UAV flights and ground robot missions were run in the damaged cathedral of Mirandola for the Italian National Fire Corps \cite{kruijff2012mirandola}.
+\end{itemize}
+
+\section{Problem Definition: Views and Perspective Taking}
+\begin{itemize}
+  \item \textbf{Berlin example (exocentric view).} During the 2021 industrial hall fire in Berlin, a second UAV gave its pilot an outside view of the first UAV to guide it out of the hall through a roof opening \cite{surmann2024}.
+  \item \textbf{Locating casualties from UAV video.} When paramedics located casualties from UAV video of a simulated mass-casualty incident, only about half of them placed at least 12 of 15 casualties in the correct 27\,$\times$\,20\,m area \cite{sibley2018uav}.
+  \item \textbf{Egocentric view and spatial awareness.} The egocentric view makes it hard to judge where an observed object lies relative to the site \cite{hollands2011}. (Check against the full paper before use.)
+  \item \textbf{Map-to-view transformation.} Mapping a top-down map onto a first-person 3D view produces larger angular errors than standard perspective-taking tests \cite{he2022ivtt}.
+  \item \textbf{Cost of switching frames of reference.} Switching between egocentric and allocentric frames of reference has a measurable cognitive cost, which is higher when switching from an allocentric to an egocentric frame \cite{orti2025switching}.
+  \item \textbf{Relating video and map.} Relating the egocentric video to the allocentric map remains tedious, for example when a target known from the map has to be found in the video, and can lead to misinterpretations when the target is occluded \cite{ruano2017ar}.
+  \item \textbf{Limits of the map.} A map or 3D model of the site, in turn, lacks the detail and timeliness of the live camera image.
+  \item \textbf{3D perspective taking in the cross-view transfer.} This transfer requires \emph{3D perspective taking}, the ability to imagine a scene from another viewpoint \cite{brucato2022measuring}: from a camera image, a responder has to infer where the UAV is, which direction it faces, and how the scene relates to a map or a 3D model.
+  \item \textbf{Perspective taking as a separate ability.} Spatial perspective taking is separable from the ability to mentally rotate objects \cite{kozhevnikov2001dissociation} and is particularly relevant to navigation \cite{brucato2022measuring}.
+  \item \textbf{Examples of targets and events.} Targets and events observed in one view, such as a victim, a fire hotspot, or a change in water level; for example, a victim detected in the UAV video that has to appear on the map.
+\end{itemize}
+
+\section{Problem Definition: Roles and Information Needs}
+\begin{itemize}
+  \item \textbf{Needs by role.} In a design-thinking study with 18 stakeholders of a multi-UAV platform, the command centre asked for an overview of the disaster area and real-time feedback, whereas units in the field asked for the locations of victims and hazards and for visual confirmation of uncertain information \cite{friedrich2020respondrone}.
+  \item \textbf{UAV imagery versus GIS layers.} In an evaluation with 23 active incident commanders, UAV imagery was valued mainly for the rapid size-up of an incident, whereas GIS layers supported spatial planning, hazard delineation, and resource coordination \cite{hancko2026c2}.
+\end{itemize}
+
+\section{Knowledge Gap: Statements Shortened in V5-02 (30 Nov 2026)}
+\begin{itemize}
+  \item \textbf{Allocentric multi-robot view.} Fusing the perception of several robots into a shared virtual environment viewed from an allocentric, top-down perspective made overview tasks faster than egocentric control, while egocentric control remained better for precise manipulation \cite{uhde2026allocentric}.
+  \item \textbf{AR tool for UAV operators.} An augmented reality tool for route orientation and target identification, which brings map and mission information into the UAV video, improved the situation awareness of UAV operators \cite{ruano2017ar}.
+  \item \textbf{Simulated search and rescue.} In a simulated search and rescue task, overlaying system information on the camera view raised objective situation awareness without changing workload or performance \cite{rebensky2021hud}.
+  \item \textbf{How perspective taking is studied.} Spatial perspective taking is studied mainly with paper-and-pencil or computerized figural tasks \cite{he2022ivtt}, so it is unknown how far visual cues that link the views can take over the 3D perspective taking that UAV-based emergency tasks require.
+  \item \textbf{Closest work, in detail.} The closest work combined GIS layers, UAV imagery, and virtual reality in a command-and-control training environment for fire-service incident commanders and found that the usefulness of each source differed between scenarios; however, this pilot study used a single-group pre-post design without a control group, relied on perceived measures, and did not measure situation awareness directly \cite{hancko2026c2}.
+  \item \textbf{Examples in the objective.} Targets and events such as victims detected in the video, fire hotspots in thermal images, and changes such as rising or falling water levels.
+\end{itemize}
+
+\section{Methodology: Requirements Table (removed 30 Nov 2026)}
+Table~\ref{tab:req-template} shows the intended structure of the requirements list.
+
+\begin{table}[h]
+\centering
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{2.2cm}@{}}
+\toprule
+\textbf{ID} & \textbf{Level} & \textbf{Requirement (example)} & \textbf{Traced to} \\
+\midrule
+C-INF-01 & High & The commander knows the location of all detected persons on the site. & Task T1 \\
+C-INF-01.1 & Low & Each detected person is shown on the map within 2\,s of detection, with a position error below 5\,m. & RQ2, RQ3 \\
+C-VIS-01 & High & Detected persons are visible on the map without opening the drone video. & RQ4 \\
+C-INT-01 & High & Person detections from the drone video are georeferenced onto the map. & RQ2 \\
+\bottomrule
+\end{tabularx}
+\caption{Structure of the requirements list (C = commander; INF, VIS, INT = information, visualization, integration). The values are placeholders until Step 1 is complete.}
+\label{tab:req-template}
+\end{table}
+
+\section{Further Possible References}
+\begin{itemize}
+  \item Older theory and other secondary sources for the literature review are listed in SecondaryReferencesV5-02.tex, including the references by Murphy \cite{murphy2004hri, murphy2004trial, murphy2006katrina, murphy2016handbook, murphy2018webinar}.
+\end{itemize}
+
+\bibliographystyle{unsrtnat}
+\bibliography{ReferencesV5-02,SecondaryReferencesV5-02}
+
+\end{document}
